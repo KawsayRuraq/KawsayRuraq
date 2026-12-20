@@ -23,7 +23,7 @@
 - **Mezo Hackathon (Nov 2025)** — 1st Place · [KhipuVault](https://github.com/KawsayRuraq/KhipuVault)
 - **The BOS Hackathon (Jan 2026)** — Joint Winner · [zkUSD](https://github.com/KawsayRuraq/zkUSD) · [Testnet4 proof](https://mempool.space/testnet4/tx/f5a19de4e1297fd681711b912c61dc5514aea2676aafce4737b377267ef6167d)
 - **Bitcoin / Charms Hackathon (2026)** — Winner · [BitcoinSparks](https://github.com/KawsayRuraq/bitcoinbaby)
-- **Bolivia Blockchain Hackathon** — Winner · ANDE Network *(`@NunaLabsDev`)*
+- **Bolivia Blockchain Hackathon** — Winner · [ANDE Chain](https://github.com/KawsayRuraq/ande-chain) ([Explorer](https://github.com/KawsayRuraq/ande-explorer) · [Faucet](https://github.com/KawsayRuraq/ande-faucet) · [Web](https://github.com/KawsayRuraq/ande-web))
 
 ### Also Built
 
