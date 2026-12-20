@@ -1,16 +1,41 @@
 <div align="center">
   <img src="./avatar-sorobit-nft.jpg" width="150" alt="KawsayRuraq Sorobit NFT" />
-  <h1>KawsayRuraq · Web3 Security & Modular DeFi Systems</h1>
-  <p>Protocol Security Auditing · Automated DeFi & Liquidation Systems · Stellar Soroban & Celestia Modular Stack</p>
+
+  # KawsayRuraq
+
+  **Web3 Security Researcher & Modular DeFi Systems Engineer**
+
+  Stellar Soroban · Celestia · Cosmos SDK · Protocol Security
 </div>
 
----
+## About
 
-### Focus Areas
-- **Protocol Security & Formal Invariants:** Go / CometBFT / Cosmos SDK, Rust / Soroban smart contracts, deterministic fuzzing & consensus invariant auditing.
-- **Modular Rollups & Quantitative Infrastructure:** Celestia DA ecosystem (`Derive v3`, `Orderly`, `Initia`), real-time WebSocket telemetry, and automated risk engines.
-- **Open-Source Web3 Tooling:** Core builder at [@NunaLabsDev](https://github.com/NunaLabsDev) — non-custodial Stellar Soroban SDKs, security shields, and SEP-50 on-chain pixel art.
+I design and audit decentralized systems with an emphasis on **deterministic behavior, fail-safe invariants, and reproducible infrastructure**.
 
-### Security & Contact
-- Responsible disclosure / security collaboration: `security@astronuna.com`
+My current work spans smart-contract security, modular blockchain infrastructure, DeFi risk systems, and developer tooling.
+
+## Selected Work
+
+| Project | Area | Stack |
+|---|---|---|
+| [AstroGate](https://github.com/NunaLabsDev/astrogate) | Fair launchpad, AMM and on-chain collectibles | TypeScript, Stellar, Soroban |
+| [Astro Developer Hub](https://github.com/NunaLabsDev/astro-developers) | SDK guides and auditable Soroban examples | Rust, Stellar, MCP |
+| [PulseGuard](https://github.com/NunaLabsDev/pulseguard) | Oracle aggregation and circuit breaker | Rust, Soroban |
+| [ClearRail](https://github.com/NunaLabsDev/clearrail) | Cross-chain USDC routing | Rust, Soroban, CCTP V2 |
+
+## Technical Focus
+
+- Protocol security and formal invariants
+- Stellar Soroban smart contracts and deterministic testing
+- Celestia and Cosmos modular infrastructure
+- DeFi liquidation, oracle, and circuit-breaker systems
+- Auditable SDKs and open-source developer tooling
+
+## Open Source
+
+Core builder at [NunaLabsDev](https://github.com/NunaLabsDev), working across Stellar Soroban infrastructure, security tooling, and developer documentation.
+
+## Contact
+
+- Responsible disclosure: `security@astronuna.com`
 - Organization: [NunaLabsDev](https://github.com/NunaLabsDev)
