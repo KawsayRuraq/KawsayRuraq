@@ -16,21 +16,28 @@
 
 ## About
 
-I design, ship, and audit decentralized systems focused on **deterministic behavior, fail-safe invariants, and reproducible infrastructure** — spanning smart-contract security, modular rollups, cross-chain liquidity, and autonomous AI agent guardrails.
+I design, ship, and audit decentralized systems focused on **deterministic behavior, fail-safe invariants, and reproducible infrastructure** — spanning smart-contract security, custom Reth/EVM rollups, Bitcoin ZK protocols, cross-chain liquidity, and autonomous AI agent guardrails.
 
 ---
 
 ## 🏆 Hackathon Wins
 
-| Event | Date | Award / Status | Project | Highlights & Proof |
+| Event | Date | Award / Status | Project | Highlights & Verified Links |
 | :--- | :---: | :--- | :--- | :--- |
 | **Mezo Hackathon: Accelerating Bitcoin for Everyday Finance** | Nov 2025 | **1st Place — Track 1 ($7,500 MUSD)** | **[KhipuVault](https://github.com/Ande-Labs/KhipuVault)** | 6 UUPS Solidity contracts on Mezo Testnet, 150+ Foundry tests, Slither review, Next.js 15 + indexer + 86-page docs (**323 commits**) · [Mezo](https://mezo.org) |
-| **The BOS Hackathon** *(BitcoinOS / Encode Club)* | Jan 2026 | **Joint Winner** | **[zkUSD Protocol](https://github.com/Ande-Labs/zkUSD)** | Bridge-free UTXO CDP stablecoin on Bitcoin Testnet4 with recursive ZK proofs via Charms (**122 commits**) · [Encode Club](https://www.encodeclub.com) |
-| **Bolivia Blockchain Hackathon** | 2025 | **Winner** | **[ANDE Network](https://github.com/Ande-Labs)** | Sovereign EVM rollup on Celestia DA (`Chain ID 6174`), BFT consensus, Token Duality precompile & 80/20 MEV redistribution |
+| **The BOS Hackathon** *(BitcoinOS / Encode Club)* | Jan 2026 | **Joint Winner** | **[zkUSD Protocol](https://github.com/Ande-Labs/zkUSD)** | Bridge-free UTXO CDP stablecoin on Bitcoin Testnet4 with recursive ZK proofs via Charms (**122 commits**) · [First 10 zkUSD Mint TX](https://mempool.space/testnet4/tx/f5a19de4e1297fd681711b912c61dc5514aea2676aafce4737b377267ef6167d) · [Encode Club](https://www.encodeclub.com) |
+| **Bitcoin / Charms Hackathon** | 2026 | **Winner** | **[BitcoinSparks](https://github.com/ruwaq/bitcoinbaby)** | Proof-of-Useful-Work mining ecosystem on Bitcoin Testnet4 (Charms, Next.js 16, CF Workers, WebGPU, Transformers.js, **374 commits**) · [API Health](https://bitcoinbaby-api.andeanlabs-58f.workers.dev/health) |
+| **Bolivia Blockchain Hackathon** | 2025 | **Winner** | **[ANDE Network](https://github.com/Ande-Labs)** *(part of `@NunaLabsDev`)* | Sovereign EVM rollup on Celestia DA (`Chain ID 6174`), BFT consensus, Token Duality precompile & 80/20 MEV redistribution *(migrating from `@Ande-Labs` → `@NunaLabsDev`; links & explorer refresh in progress)* |
 
 ---
 
-## ⚡ Core Infrastructure — [`@NunaLabsDev`](https://github.com/NunaLabsDev) *(Stellar Soroban Protocol 30)*
+## ⚙️ Protocol-Level Rust Contribution
+
+- **[`evstack/ev-reth` PR #76 — `feat(precompiles): add Token Duality precompile`](https://github.com/evstack/ev-reth/pull/76)** (`+1,674 / -4` LOC across 7 Rust files) — Celo-style native-to-ERC-20 Token Duality precompile at `0x00..00FD` with admin/allowlist auth, per-call/per-block rate limits & chainspec activation height. *(Closed upstream without merge; shipped inside our custom ANDE Network rollup fork.)*
+
+---
+
+## ⚡ Core Infrastructure — [`@NunaLabsDev`](https://github.com/NunaLabsDev) *(Stellar Soroban Protocol 30 & ANDE)*
 
 | Project | Role | Stack | Links |
 | :--- | :--- | :--- | :--- |
@@ -39,7 +46,7 @@ I design, ship, and audit decentralized systems focused on **deterministic behav
 | **[AstroGate](https://github.com/NunaLabsDev/astrogate)** | Fair-Flywheel launchpad, Soroswap AMM & Sorobits SEP-50 NFTs | Rust, TS, Cloudflare | [Live Demo](https://astrogate.pages.dev) |
 | **[Astro Developer Hub](https://github.com/NunaLabsDev/astro-developers)** | Public SDKs (`@astrowallet/connect`, `@astrowallet/security-shield`), MCP configs & ClaimEscrow V3.1 | Rust, Stellar, MCP | [Docs](https://astro-wallet-docs.pages.dev) |
 
-> *Production-beta companion Telegram Mini Apps **AstroWallet** and **AstroDex** are maintained privately under `@NunaLabsDev`.*
+> *Production-beta companion Telegram Mini Apps **AstroWallet** and **AstroDex** are maintained privately under `@NunaLabsDev`. Legacy `@Ande-Labs` repos (including **ANDE Network**) are scheduled for consolidation into `@NunaLabsDev`.*
 
 ---
 
@@ -53,10 +60,7 @@ Projects shipped for hackathons and continuously iterated or hardened:
 | **[CantonVault](https://github.com/ruwaq/CantonVault)** | Build on Canton *(Aug 2026)* | Daml 3.x, Canton 3.5.9, TypeScript | Privacy-first trade finance, **22/22 tests** (**139c**) · [Live](https://canton-vault.pages.dev) · [Video](https://youtu.be/VjrZj5h4ItM) |
 | **[AgentShield](https://github.com/ruwaq/AgentShield)** | Somnia Agentathon *(Jul 2026)* | Solidity, Foundry, TS, Somnia LLM | Pre-execution `ALLOW/WARN/BLOCK` risk guard for AI agents |
 | **[QURI Protocol](https://github.com/Ande-Labs/QURI-PROTOCOL)** | ICP Bitcoin DeFi *(Dec 2025)* | Rust, ICP Canisters, TS | Bitcoin Runes on ICP: SIWB, Dead Man's Switch & vetKeys (**102c**) |
-| **[BitcoinSparks](https://github.com/ruwaq/bitcoinbaby)** | Bitcoin / Charms *(2026)* | Next.js 16, CF Workers, WebGPU, Charms | Proof-of-Useful-Work ecosystem on Testnet4 (**374c**) |
 | **[Yanapa](https://github.com/ruwaq/yanapa)** | Social Good AI *(2026)* | PWA, Offline-First AI | Indigenous languages assistant: ES/QU/AY/GN (**62c**) · [Live](https://yanapa.vercel.app) |
-| **[Stellar Sentinel Arena](https://github.com/KawsayRuraq/stellar-sentinel-arena)** | AI × Web3 Security *(2026)* | Rust, Soroban, TS, Passkeys | Decentralized AI jailbreak & red-teaming arena |
-| **[LearnHack](https://github.com/KawsayRuraq/learnhack)** | Purple Team Lab *(2026)* | Docker, Linux, Python | Local Red + Blue Team lab with automated checks (**23c**) |
 | **[BOBT](https://github.com/Ande-Labs/BOBT)** | Stablecoin *(2025)* | Rust, Soroban, SEP-41 | Bolivian Peso stablecoin contracts (RBAC, pause, freeze/clawback) |
 | **[Night Runner](https://github.com/ruwaq/night-runner)** | Autonomous DevTools *(2026)* | Shell, Node, LLM | Overnight autonomous bug-fix & test loop CLI (**28c**) |
 | **[NovaTerm](https://github.com/ruwaq/NovaTerm)** | Mobile DevTools *(2026)* | Rust, Kotlin, Android | GPU-accelerated Android terminal tooling (**263c**) |
@@ -89,5 +93,5 @@ Archives: [Nuna-Web](https://github.com/nunalabs/Nuna-Web) *(100+ commits, 2021�
 ## Ecosystem & Archives
 
 - Active profile & org: **`@KawsayRuraq`** · [`@NunaLabsDev`](https://github.com/NunaLabsDev)
-- Hackathon & historical archives: [`@Ande-Labs`](https://github.com/Ande-Labs) · [`@ruwaq`](https://github.com/ruwaq) · [`@nunalabs`](https://github.com/nunalabs)
+- Legacy archives (consolidating into `@NunaLabsDev`): [`@Ande-Labs`](https://github.com/Ande-Labs) · [`@ruwaq`](https://github.com/ruwaq) · [`@nunalabs`](https://github.com/nunalabs)
 - Responsible disclosure: `security@astronuna.com`
