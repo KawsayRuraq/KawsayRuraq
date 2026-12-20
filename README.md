@@ -20,17 +20,17 @@
 
 ### Hackathon Wins
 
-- **Mezo Hackathon (Nov 2025)** — 1st Place · [KhipuVault](https://github.com/Ande-Labs/KhipuVault)
-- **The BOS Hackathon (Jan 2026)** — Joint Winner · [zkUSD](https://github.com/Ande-Labs/zkUSD) · [Testnet4 proof](https://mempool.space/testnet4/tx/f5a19de4e1297fd681711b912c61dc5514aea2676aafce4737b377267ef6167d)
+- **Mezo Hackathon (Nov 2025)** — 1st Place · [KhipuVault](https://github.com/KawsayRuraq/KhipuVault)
+- **The BOS Hackathon (Jan 2026)** — Joint Winner · [zkUSD](https://github.com/KawsayRuraq/zkUSD) · [Testnet4 proof](https://mempool.space/testnet4/tx/f5a19de4e1297fd681711b912c61dc5514aea2676aafce4737b377267ef6167d)
 - **Bitcoin / Charms Hackathon (2026)** — Winner · [BitcoinSparks](https://github.com/ruwaq/bitcoinbaby)
-- **Bolivia Blockchain Hackathon** — Winner · [ANDE Network](https://github.com/Ande-Labs) *(`@NunaLabsDev`)*
+- **Bolivia Blockchain Hackathon** — Winner · ANDE Network *(`@NunaLabsDev`)*
 
 ### Also Built
 
 - [`evstack/ev-reth` #76](https://github.com/evstack/ev-reth/pull/76) — Token Duality precompile in Rust *(PR closed upstream, used in ANDE fork)*
-- [Pouch](https://github.com/ruwaq/pouch) ([live](https://pouch-orpin.vercel.app)) · [CantonVault](https://github.com/ruwaq/CantonVault) ([live](https://canton-vault.pages.dev)) · [AgentShield](https://github.com/ruwaq/AgentShield) · [QURI Protocol](https://github.com/Ande-Labs/QURI-PROTOCOL) · [Yanapa](https://github.com/ruwaq/yanapa) ([live](https://yanapa.vercel.app)) · [BOBT](https://github.com/Ande-Labs/BOBT)
+- [Pouch](https://github.com/ruwaq/pouch) ([live](https://pouch-orpin.vercel.app)) · [CantonVault](https://github.com/ruwaq/CantonVault) ([live](https://canton-vault.pages.dev)) · [AgentShield](https://github.com/ruwaq/AgentShield) · [QURI Protocol](https://github.com/KawsayRuraq/QURI-PROTOCOL) · [Yanapa](https://github.com/ruwaq/yanapa) ([live](https://yanapa.vercel.app)) · [BOBT](https://github.com/KawsayRuraq/BOBT)
 - **Earlier:** [Nuna Project Art](https://github.com/nunalabs/Nuna-Web) (2021–2024) — [`$NUNA`](https://stellar.expert/explorer/public/asset/NUNA-GCX2ENOVSSOOH6G4HIOBMPCBFXHDVDGA546NK3ZFX3NP3QS25BKZBWOW) on Stellar Mainnet (5,515 holders · 66 LPs)
 
 ---
 
-<sub>Contact: `security@astronuna.com` · [`@NunaLabsDev`](https://github.com/NunaLabsDev) · [`@ruwaq`](https://github.com/ruwaq) · [`@Ande-Labs`](https://github.com/Ande-Labs)</sub>
+<sub>Contact: `security@astronuna.com` · [`@NunaLabsDev`](https://github.com/NunaLabsDev) · [`@ruwaq`](https://github.com/ruwaq)</sub>
